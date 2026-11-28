@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Bridge | Recruitment Consultancy – Connecting People</title>
+<meta name="description" content="Skill Bridge is a technology-driven recruitment consultancy connecting exceptional talent with forward-looking companies. AI-driven matching, performance-based fees, career coaching.">
+<meta name="theme-color" content="#C01F24">
+<meta property="og:title" content="Skill Bridge – Connecting People">
+<meta property="og:description" content="Your next great hire is just a conversation away. Performance-based recruitment with AI-driven candidate matching.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.skillbridgepro.in">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 40'%3E%3Cpath d='M4 38 Q32 4 60 38 L52 38 Q48 28 44 38 L38 38 Q35 26 32 26 Q29 26 26 38 L20 38 Q16 28 12 38Z' fill='%233a3d42'/%3E%3Ccircle cx='32' cy='6' r='5' fill='%23C01F24'/%3E%3Ccircle cx='19' cy='12' r='4' fill='%23C01F24'/%3E%3Ccircle cx='45' cy='12' r='4' fill='%23C01F24'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#C01F24; --red-d:#9E161B; --red-l:#FCEBEC;
+  --ink:#1E2024; --ink-2:#2B2E33; --slate:#3A3D42;
+  --text:#2B2E33; --muted:#5F646C; --line:#E6E7EA;
+  --bg:#FFFFFF; --bg-2:#F6F6F7;
+  --radius:16px; --shadow:0 10px 30px rgba(20,22,26,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:88px 0;scroll-margin-top:70px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.eyebrow::before{content:"";width:22px;height:3px;background:var(--red);border-radius:2px;transform:skewX(-20deg)}
+h1,h2,h3{color:var(--ink);line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(1.75rem,3.6vw,2.6rem);margin:12px 0 14px;font-weight:800}
+h3{font-size:1.12rem;font-weight:700}
+.lead{font-size:1.06rem;color:var(--muted);max-width:640px}
+.center{text-align:center}.center .lead{margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:.97rem;border:2px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;min-height:48px}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 20px rgba(192,31,36,.28)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-outline{border-color:var(--ink);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:.25s}
+.nav.scrolled{border-color:var(--line);box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.nav .container{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:46px;height:30px}
+.brand b{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--ink);line-height:1}
+.brand small{display:block;font-size:.66rem;color:var(--muted);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.links{display:flex;align-items:center;gap:28px;font-weight:600;font-size:.94rem}
+.links a:not(.btn){color:var(--slate);position:relative}
+.links a:not(.btn):hover{color:var(--red)}
+.links .btn{padding:10px 20px;min-height:42px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative}
+.burger span,.burger span::before,.burger span::after{position:absolute;left:11px;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;content:""}
+.burger span{top:21px}.burger span::before{top:-7px;left:0}.burger span::after{top:7px;left:0}
+.nav.open .burger span{background:transparent}
+.nav.open .burger span::before{top:0;transform:rotate(45deg)}
+.nav.open .burger span::after{top:0;transform:rotate(-45deg)}
+
+/* HERO */
+.hero{position:relative;background:var(--ink);color:#fff;padding:150px 0 110px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:100%;pointer-events:none}
+.hero::after{background:#B7B9BD;opacity:.14;clip-path:polygon(0 100%,100% 38%,100% 52%,0 100%)}
+.hero::before{background:linear-gradient(120deg,var(--red),var(--red-d));clip-path:polygon(0 100%,100% 56%,100% 100%)}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5.4vw,3.9rem);font-weight:800;margin:16px 0 18px}
+.hero h1 em{font-style:normal;color:#FF5A5F}
+.hero p{color:#C9CBD0;font-size:1.1rem;max-width:560px}
+.hero .eyebrow{color:#FF7A7E}.hero .eyebrow::before{background:#FF7A7E}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;color:#DADCE0;font-size:.92rem;font-weight:500}
+.hero-points span{display:flex;align-items:center;gap:8px}
+.hero-points svg{width:18px;height:18px;color:#FF7A7E}
+.hero-card{background:#fff;color:var(--text);border-radius:22px;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.hero-card .hc-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.hero-card .hc-head b{font-size:1rem;color:var(--ink)}
+.pill{font-size:.72rem;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--red-l);color:var(--red)}
+.match{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+.avatar{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:.85rem;flex:none}
+.match .info{flex:1;min-width:0}
+.match .info b{display:block;font-size:.9rem;color:var(--ink)}
+.match .info small{color:var(--muted);font-size:.78rem}
+.score{font-weight:800;color:var(--red);font-size:.95rem}
+.bar{height:6px;background:var(--bg-2);border-radius:6px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),#FF6B6F);border-radius:6px}
+.hc-foot{display:flex;justify-content:space-between;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.hc-foot b{color:var(--ink)}
+
+/* STRIP */
+.strip{background:var(--bg-2);padding:34px 0;border-bottom:1px solid var(--line)}
+.strip .container{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);font-weight:800;color:var(--ink)}
+.stat b span{color:var(--red)}
+.stat small{color:var(--muted);font-size:.86rem;font-weight:500}
+
+/* ABOUT */
+.about .container{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-visual{position:relative;background:linear-gradient(160deg,var(--ink) 0%,var(--slate) 100%);border-radius:24px;padding:46px 34px;color:#fff;overflow:hidden;min-height:400px;display:flex;flex-direction:column;justify-content:flex-end}
+.about-visual::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-60px;height:140px;background:var(--red);transform:skewY(-8deg)}
+.about-visual svg.big{position:absolute;top:34px;left:50%;transform:translateX(-50%);width:46%;max-width:240px;opacity:.95}
+.about-visual blockquote{position:relative;z-index:1;font-size:1.3rem;font-weight:700;line-height:1.35;margin-bottom:44px}
+.about-visual blockquote small{display:block;margin-top:10px;font-size:.85rem;font-weight:500;color:#D9DADD}
+.checks{list-style:none;margin-top:22px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.checks svg{flex:none;width:22px;height:22px;color:var(--red);margin-top:2px}
+
+/* CARDS */
+.grid{display:grid;gap:22px;margin-top:46px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.25s;position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.card p{color:var(--muted);font-size:.95rem;margin-top:8px}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--red-l);color:var(--red);margin-bottom:18px}
+.ico svg{width:26px;height:26px}
+.card:hover .ico{background:var(--red);color:#fff}
+.bg2{background:var(--bg-2)}
+
+/* USP timeline */
+.usp{position:relative}
+.usp .card{text-align:center;padding:26px 20px}
+.usp .ico{margin:0 auto 16px;border-radius:50%;width:60px;height:60px}
+.usp .num{position:absolute;top:14px;right:16px;font-size:.75rem;font-weight:800;color:#C5C7CB}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:46px;counter-reset:s}
+.step{position:relative;padding:26px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font-size:2.4rem;font-weight:800;color:var(--red);opacity:.18;position:absolute;top:10px;right:18px}
+.step h3{margin-bottom:6px}
+.step p{color:var(--muted);font-size:.93rem}
+.step .tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--red);background:var(--red-l);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+
+/* PRICING */
+.pricing{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.pricing h2{color:#fff}.pricing .lead{color:#B9BCC2}
+.pricing .eyebrow{color:#FF7A7E}.pricing .eyebrow::before{background:#FF7A7E}
+.price-wrap{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:22px;margin-top:46px;align-items:stretch}
+.price{background:var(--ink-2);border:1px solid #3A3E45;border-radius:20px;padding:30px}
+.price.feat{background:#fff;color:var(--text);border-color:#fff}
+.price .lbl{font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FF7A7E}
+.price.feat .lbl{color:var(--red)}
+.price .amt{font-size:3rem;font-weight:800;line-height:1;margin:14px 0 6px;color:#fff}
+.price.feat .amt{color:var(--ink)}
+.price .amt small{font-size:1rem;font-weight:600;color:#9EA2A9}
+.price p{color:#B9BCC2;font-size:.94rem}
+.price.feat p{color:var(--muted)}
+.price ul{list-style:none;margin:20px 0 0;display:grid;gap:10px;font-size:.92rem}
+.price li{display:flex;gap:10px;color:#DADCE0}
+.price.feat li{color:var(--text)}
+.price li::before{content:"";width:18px;height:18px;flex:none;margin-top:3px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.calc{background:linear-gradient(160deg,var(--red),var(--red-d));border-radius:20px;padding:30px;display:flex;flex-direction:column}
+.calc h3{color:#fff;font-size:1.2rem}
+.calc p{color:#FFD9DA;font-size:.9rem;margin:6px 0 18px}
+.calc label{font-size:.82rem;font-weight:700;color:#FFE5E6}
+.calc .inp{display:flex;align-items:center;background:#fff;border-radius:12px;margin-top:8px;overflow:hidden}
+.calc .inp span{padding:0 12px 0 16px;color:var(--muted);font-weight:700}
+.calc input[type=number]{flex:1;min-width:0;border:0;outline:0;padding:14px 8px;font:inherit;font-weight:700;font-size:1.1rem;color:var(--ink)}
+.calc .inp em{font-style:normal;padding-right:16px;color:var(--muted);font-weight:600;font-size:.88rem}
+.calc input[type=range]{width:100%;margin:18px 0 6px;accent-color:#fff}
+.calc .out{margin-top:auto;background:rgba(0,0,0,.18);border-radius:14px;padding:16px 18px}
+.calc .out small{color:#FFD9DA;font-size:.8rem}
+.calc .out b{display:block;font-size:1.9rem;color:#fff;font-weight:800;line-height:1.2}
+.calc .out i{font-style:normal;color:#FFE5E6;font-size:.82rem}
+
+/* SEEKERS */
+.seek .container{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tiers{display:grid;gap:16px}
+.tier{display:flex;gap:16px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.tier .ico{margin:0;flex:none}
+.tier p{color:var(--muted);font-size:.93rem;margin-top:4px}
+.tier .badge{font-size:.7rem;font-weight:800;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.b-free{background:#E7F6EC;color:#1C7C3E}.b-pro{background:var(--red-l);color:var(--red)}
+
+/* ADVANTAGE & MARKET */
+.adv{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:46px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.adv > div{padding:34px 30px;border-right:1px solid var(--line)}
+.adv > div:last-child{border-right:0}
+.adv .n{font-size:.8rem;font-weight:800;color:var(--red);letter-spacing:.1em}
+.adv h3{margin:10px 0 8px;font-size:1.2rem}
+.adv p{color:var(--muted);font-size:.95rem}
+.market{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.market div{display:flex;gap:12px;align-items:center;padding:18px 20px;border-radius:14px;background:var(--bg-2);font-weight:600;font-size:.93rem;color:var(--ink)}
+.market svg{flex:none;width:22px;height:22px;color:var(--red)}
+
+/* MARKETING */
+.mk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+
+/* TEAM */
+.team-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:46px;max-width:900px;margin-left:auto;margin-right:auto}
+.member{display:flex;gap:20px;align-items:flex-start;padding:28px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.member .avatar{width:72px;height:72px;font-size:1.35rem;background:linear-gradient(140deg,var(--red),var(--slate))}
+.member .role{color:var(--red);font-size:.85rem;font-weight:700;margin:2px 0 8px}
+.member p{color:var(--muted);font-size:.93rem}
+
+/* CTA + CONTACT */
+.cta{background:linear-gradient(120deg,var(--red) 0%,var(--red-d) 100%);color:#fff;border-radius:26px;padding:56px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:40px solid rgba(255,255,255,.08)}
+.cta h2{color:#fff;margin:0 0 10px}
+.cta p{color:#FFE1E2}
+.cta .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;position:relative;z-index:1}
+.cta .btn-white{background:#fff;color:var(--red)}
+.cta .btn-white:hover{transform:translateY(-2px)}
+.contact .container{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}
+.cinfo{display:grid;gap:14px;margin-top:26px}
+.cinfo > a,.cinfo > div{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:#fff;transition:.2s}
+.cinfo > a:hover{border-color:var(--red)}
+.cinfo .ico{margin:0;width:44px;height:44px;flex:none}
+.cinfo small{display:block;color:var(--muted);font-size:.78rem;font-weight:600}
+.cinfo b{color:var(--ink);font-size:.98rem;word-break:break-word}
+form.card{padding:32px}
+form.card:hover{transform:none}
+.tabs{display:flex;background:var(--bg-2);border-radius:999px;padding:5px;margin-bottom:20px}
+.tabs button{flex:1;border:0;background:none;padding:11px;border-radius:999px;font:inherit;font-weight:700;font-size:.9rem;color:var(--muted);cursor:pointer;min-height:44px}
+.tabs button.on{background:#fff;color:var(--red);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.82rem;font-weight:700;color:var(--ink);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px;color:var(--ink);background:#fff;transition:.2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--red);box-shadow:0 0 0 4px rgba(192,31,36,.1)}
+.field textarea{resize:vertical;min-height:96px}
+.form-note{font-size:.8rem;color:var(--muted);margin-top:10px;text-align:center}
+.hide{display:none}
+
+/* FOOTER */
+footer{background:var(--ink);color:#B9BCC2;padding:60px 0 26px;margin-top:88px}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:36px}
+footer .brand b{color:#fff}
+footer .brand small{color:#9EA2A9}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:9px;font-size:.92rem}
+footer a:hover{color:#fff}
+footer p{font-size:.92rem;margin-top:14px;max-width:320px}
+.fbot{border-top:1px solid #33363C;margin-top:42px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.84rem}
+
+/* WhatsApp FAB */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4);transition:.2s}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:30px;height:30px;color:#fff}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* RESPONSIVE */
+@media (max-width:1080px){
+  .g5{grid-template-columns:repeat(3,1fr)}
+  .price-wrap{grid-template-columns:1fr 1fr}
+  .calc{grid-column:1/-1}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .links{position:fixed;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:10px 20px 22px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(0,0,0,.08);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s}
+  .nav.open .links{transform:none;opacity:1;visibility:visible}
+  .links a:not(.btn){padding:14px 4px;border-bottom:1px solid var(--line);font-size:1rem}
+  .links .btn{margin-top:16px;min-height:48px}
+  .burger{display:block}
+  .hero{padding:120px 0 80px}
+  .hero .container,.about .container,.seek .container,.contact .container{grid-template-columns:1fr;gap:40px}
+  .hero::before{clip-path:polygon(0 100%,100% 80%,100% 100%)}
+  .hero::after{clip-path:polygon(0 100%,100% 70%,100% 78%,0 100%)}
+  .g3,.mk{grid-template-columns:1fr 1fr}
+  .adv{grid-template-columns:1fr}
+  .adv > div{border-right:0;border-bottom:1px solid var(--line)}
+  .adv > div:last-child{border-bottom:0}
+  .market{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:40px 28px}
+  .cta .btns{justify-content:flex-start}
+  .strip .container{grid-template-columns:repeat(2,1fr);row-gap:26px}
+}
+@media (max-width:600px){
+  section{padding:64px 0}
+  .container{padding:0 16px}
+  .g3,.g5,.mk,.steps,.price-wrap{grid-template-columns:1fr}
+  .hero-cta .btn{flex:1 1 100%}
+  .row{grid-template-columns:1fr;gap:0}
+  .member{flex-direction:column}
+  .fgrid{grid-template-columns:1fr}
+  .cta .btn{flex:1 1 100%}
+  .hero-card{padding:18px}
+  .price .amt{font-size:2.6rem}
+  footer{margin-top:64px}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 120 64">
+      <path d="M6 60 Q60 4 114 60 L102 60 Q97 46 92 46 Q87 46 83 60 L73 60 Q69 42 60 42 Q51 42 47 60 L37 60 Q33 46 28 46 Q23 46 18 60Z" fill="#3A3D42"/>
+      <circle cx="60" cy="9" r="8" fill="#C01F24"/>
+      <circle cx="38" cy="18" r="6" fill="#C01F24"/>
+      <circle cx="82" cy="18" r="6" fill="#C01F24"/>
+      <circle cx="20" cy="34" r="5" fill="#C01F24"/>
+      <circle cx="100" cy="34" r="5" fill="#C01F24"/>
+    </symbol>
+    <symbol id="logo-w" viewBox="0 0 120 64">
+      <path d="M6 60 Q60 4 114 60 L102 60 Q97 46 92 46 Q87 46 83 60 L73 60 Q69 42 60 42 Q51 42 47 60 L37 60 Q33 46 28 46 Q23 46 18 60Z" fill="#E4E5E8"/>
+      <circle cx="60" cy="9" r="8" fill="#FF4D52"/>
+      <circle cx="38" cy="18" r="6" fill="#FF4D52"/>
+      <circle cx="82" cy="18" r="6" fill="#FF4D52"/>
+      <circle cx="20" cy="34" r="5" fill="#FF4D52"/>
+      <circle cx="100" cy="34" r="5" fill="#FF4D52"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.4 4.2-6.5 8-6.5s7 2.1 8 6.5"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 010 6.8M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l4-4 4 2 3-2 3 1 6 3"/><path d="M6 7v7l5 4c.8.6 1.8.4 2.3-.3l3.7-4.7"/><path d="M10 15l2 1.5M13 12.5l2.5 2"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/><path d="M19 20c0 1.1-2 2-5 2"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12M12 9c-1.5-4-6-4-6-1.5S12 9 12 9zM12 9c1.5-4 6-4 6-1.5S12 9 12 9z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 00-1 1v16a1 1 0 001 1h12a1 1 0 001-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 21V5M19 19v2H6"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l7 5V5L7 10z"/><path d="M18 8a5 5 0 010 8"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 006.4 0l3-3a4.5 4.5 0 00-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 00-6.4 0l-3 3a4.5 4.5 0 006.4 6.4l1-1"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3l2 5-2.5 1.5a11 11 0 006 6L15 13l5 2v3a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1M10 21v-3h4v3"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1112 21.8zm8.4-18.2A11.8 11.8 0 001.7 17.8L0 24l6.3-1.7A11.8 11.8 0 0024 12c0-3.2-1.2-6.1-3.6-8.4z"/></symbol>
+  </defs>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="#top" class="brand" aria-label="Skill Bridge home">
+      <svg><use href="#logo"/></svg>
+      <div><b>SKILL BRIDGE</b><small>Connecting People</small></div>
+    </a>
+    <nav class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">How it Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#seekers">Job Seekers</a>
+      <a href="#team">Team</a>
+      <a href="#contact" class="btn btn-red">Hire Talent</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="rv">
+      <span class="eyebrow">Recruitment Consultancy</span>
+      <h1>Bridging <em>exceptional talent</em> with forward-looking companies.</h1>
+      <p>Skill Bridge combines AI-driven candidate matching with a personal, human touch, so you hire the right person faster and pay only when the hire is made.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-red" data-tab="employer">Hire Top Talent
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#contact" class="btn btn-ghost" data-tab="seeker">I'm Looking for a Job</a>
+      </div>
+      <div class="hero-points">
+        <span><svg><use href="#i-check"/></svg>Pay only on successful hire</span>
+        <span><svg><use href="#i-check"/></svg>AI-powered matching</span>
+        <span><svg><use href="#i-check"/></svg>Free for job seekers</span>
+      </div>
+    </div>
+    <div class="hero-card rv" aria-hidden="true">
+      <div class="hc-head"><b>Top matches · Sr. Product Manager</b><span class="pill">AI Match</span></div>
+      <div class="match"><div class="avatar" style="background:#C01F24">AR</div><div class="info"><b>Candidate A</b><small>8 yrs · Product · Fintech</small><div class="bar"><i style="width:94%"></i></div></div><span class="score">94%</span></div>
+      <div class="match"><div class="avatar" style="background:#3A3D42">NK</div><div class="info"><b>Candidate B</b><small>7 yrs · Product · SaaS</small><div class="bar"><i style="width:89%"></i></div></div><span class="score">89%</span></div>
+      <div class="match"><div class="avatar" style="background:#7A7E85">SM</div><div class="info"><b>Candidate C</b><small>9 yrs · Product · E-commerce</small><div class="bar"><i style="width:85%"></i></div></div><span class="score">85%</span></div>
+      <div class="hc-foot"><span>Shortlist ready</span><span>Interviews: <b>auto-scheduled</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="container">
+    <div class="stat"><b>₹0</b><small>Upfront cost to employers</small></div>
+    <div class="stat"><b>8.33<span>%</span></b><small>Fee for CTC up to ₹15 LPA</small></div>
+    <div class="stat"><b>15<span>+</span></b><small>Years of recruitment leadership</small></div>
+    <div class="stat"><b>100<span>%</span></b><small>Performance-based model</small></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-visual rv">
+      <svg class="big"><use href="#logo-w"/></svg>
+      <blockquote>“Your next great hire is just a conversation away.”<small>The Skill Bridge promise</small></blockquote>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">About Us</span>
+      <h2>A new kind of recruitment partner, built for growth.</h2>
+      <p class="lead">Skill Bridge is a recruitment consultancy that brings together exceptional talent and forward-looking companies. We pair industry insight with a personalised approach, so every hire helps your business grow.</p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>Efficient, technology-driven talent acquisition</li>
+        <li><svg><use href="#i-check"/></svg>Solutions customised to each business's needs</li>
+        <li><svg><use href="#i-check"/></svg>Career coaching that prepares candidates to succeed</li>
+        <li><svg><use href="#i-check"/></svg>A unit of Narendra Infotech</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- USP -->
+<section class="bg2 usp">
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">Why Skill Bridge</span>
+      <h2>Our unique selling proposition</h2>
+      <p class="lead">Five commitments that make hiring with us simple, fast and dependable.</p>
+    </div>
+    <div class="grid g5">
+      <div class="card rv"><span class="num">01</span><div class="ico"><svg><use href="#i-sliders"/></svg></div><h3>Tailor-Made Recruitment</h3><p>We shape our hiring process around how each employer works.</p></div>
+      <div class="card rv"><span class="num">02</span><div class="ico"><svg><use href="#i-users"/></svg></div><h3>Trained, Self-Driven Team</h3><p>Dedicated recruiters who make the whole experience smooth from start to finish.</p></div>
+      <div class="card rv"><span class="num">03</span><div class="ico"><svg><use href="#i-handshake"/></svg></div><h3>Dedicated Sales Team</h3><p>We work closely with clients to understand what they need and deliver it.</p></div>
+      <div class="card rv"><span class="num">04</span><div class="ico"><svg><use href="#i-gift"/></svg></div><h3>Freemium for Job Seekers</h3><p>Free core services, plus optional premium upgrades for faster career growth.</p></div>
+      <div class="card rv"><span class="num">05</span><div class="ico"><svg><use href="#i-headset"/></svg></div><h3>Strong Customer Support</h3><p>Ongoing contact and help so every client stays satisfied.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">Our Solution</span>
+      <h2>End-to-end recruitment, powered by technology</h2>
+      <p class="lead">Traditional hiring is slow and costs you good people. We use technology, expert guidance and data to make every step faster.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card rv"><div class="ico"><svg><use href="#i-chip"/></svg></div><h3>AI-Driven Candidate Matching</h3><p>Our AI system matches each candidate closely to the role, which cuts hiring time and improves accuracy.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-file"/></svg></div><h3>Career Coaching & Resume Optimisation</h3><p>We help candidates sharpen their resumes and plan their careers, so they land the right role.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-cal"/></svg></div><h3>Seamless Hiring Platform</h3><p>A simple platform for applications and interview scheduling that works well for employers and candidates.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-star"/></svg></div><h3>Employer Branding Support</h3><p>We show off your culture, values and growth paths to attract top-tier talent.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-chart"/></svg></div><h3>Data-Driven Hiring Strategy</h3><p>Analytics and insights to guide hiring decisions, workforce planning and long-term retention.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-scale"/></svg></div><h3>Flexible & Scalable Hiring</h3><p>One role or a whole team, short-term or long-term, our model grows with your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="bg2" id="process">
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">How it Works</span>
+      <h2>From requirement to onboarding in 4 steps</h2>
+      <p class="lead">A clear, time-bound process. We commit to deadlines and deliver within the agreed time frame.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><span class="tag">Day 1</span><h3>Understand the Need</h3><p>Our sales team learns your role, team culture, budget and timelines.</p></div>
+      <div class="step rv"><span class="tag">Sourcing</span><h3>AI Match & Screen</h3><p>AI matching plus recruiter screening produces a strong, relevant shortlist.</p></div>
+      <div class="step rv"><span class="tag">Interviews</span><h3>Interview & Select</h3><p>We schedule and coordinate interviews and handle feedback for you.</p></div>
+      <div class="step rv"><span class="tag">Success</span><h3>Offer & Onboard</h3><p>We help close the offer and follow up after joining. You pay only now.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">Transparent Pricing</span>
+      <h2>Performance-based. Zero risk.</h2>
+      <p class="lead">No retainers, no hidden charges. A placement fee applies only once your candidate is successfully hired.</p>
+    </div>
+    <div class="price-wrap">
+      <div class="price rv">
+        <span class="lbl">CTC up to ₹15 LPA</span>
+        <div class="amt">8.33%<small> of annual CTC</small></div>
+        <p>Ideal for junior to mid-level and specialist roles.</p>
+        <ul><li>AI-matched shortlist</li><li>Interview coordination</li><li>Offer & joining support</li></ul>
+      </div>
+      <div class="price feat rv">
+        <span class="lbl">CTC above ₹15 LPA</span>
+        <div class="amt">12%<small> of annual CTC</small></div>
+        <p>For senior, leadership and critical roles.</p>
+        <ul><li>Everything in standard</li><li>Senior and niche talent search</li><li>Employer branding support</li></ul>
+      </div>
+      <div class="calc rv">
+        <h3>Fee Calculator</h3>
+        <p>Enter the candidate's annual CTC to estimate your fee.</p>
+        <label for="ctc">Annual CTC</label>
+        <div class="inp"><span>₹</span><input type="number" id="ctc" min="1" max="200" step="0.5" value="12" inputmode="decimal"><em>LPA</em></div>
+        <input type="range" id="ctcR" min="2" max="60" step="0.5" value="12" aria-label="Annual CTC slider">
+        <div class="out" aria-live="polite"><small>Estimated placement fee</small><b id="fee">₹99,960</b><i id="feeNote">at 8.33% · CTC up to ₹15 LPA</i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEEKERS -->
+<section id="seekers">
+  <div class="container seek">
+    <div class="container" style="padding:0">
+      <div class="rv">
+        <span class="eyebrow">For Job Seekers</span>
+        <h2>Start free. Upgrade when you're ready to move faster.</h2>
+        <p class="lead">Finding a job through Skill Bridge is free. When you want more help, our premium services prepare you for the role you want.</p>
+        <div class="hero-cta"><a href="#contact" class="btn btn-red" data-tab="seeker">Submit Your Profile</a></div>
+      </div>
+      <div class="tiers">
+        <div class="tier rv"><div class="ico"><svg><use href="#i-user"/></svg></div><div><h3>Job Matching <span class="badge b-free">FREE</span></h3><p>Register once and get matched to relevant openings with our AI-powered platform.</p></div></div>
+        <div class="tier rv"><div class="ico"><svg><use href="#i-file"/></svg></div><div><h3>Professional Resume Writing <span class="badge b-pro">PREMIUM</span></h3><p>A resume rewritten by experts to get past ATS filters and catch a recruiter's eye.</p></div></div>
+        <div class="tier rv"><div class="ico"><svg><use href="#i-mic"/></svg></div><div><h3>Interview Coaching <span class="badge b-pro">PREMIUM</span></h3><p>Mock interviews and feedback so you walk in confident and prepared.</p></div></div>
+        <div class="tier rv"><div class="ico"><svg><use href="#i-book"/></svg></div><div><h3>Skill Development Programs <span class="badge b-pro">PREMIUM</span></h3><p>Targeted upskilling that makes you the obvious choice for your next role.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGE -->
+<section class="bg2">
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">Competitive Advantage</span>
+      <h2>What sets us apart</h2>
+    </div>
+    <div class="adv rv">
+      <div><span class="n">01 · TECHNOLOGY</span><h3>AI-Driven Platform</h3><p>Technology built into recruitment makes every search faster and more accurate.</p></div>
+      <div><span class="n">02 · PEOPLE</span><h3>Personalised Approach</h3><p>Career coaching and customised recruitment, not one-size-fits-all hiring.</p></div>
+      <div><span class="n">03 · BRAND</span><h3>Employer Branding</h3><p>We strengthen your presence in the job market so top talent comes to you.</p></div>
+    </div>
+    <div class="center rv" style="margin-top:56px"><h3 style="font-size:1.25rem">Who we partner with</h3></div>
+    <div class="market">
+      <div class="rv"><svg><use href="#i-building"/></svg>Companies that see recruiters as strategic hiring partners</div>
+      <div class="rv"><svg><use href="#i-target"/></svg>Businesses that value quality hiring and retention</div>
+      <div class="rv"><svg><use href="#i-clock"/></svg>Organisations filling critical positions efficiently</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETING / THOUGHT LEADERSHIP -->
+<section>
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">Our Ecosystem</span>
+      <h2>Always building the talent network</h2>
+      <p class="lead">We keep a steady pipeline of quality talent through three channels.</p>
+    </div>
+    <div class="mk">
+      <div class="card rv"><div class="ico"><svg><use href="#i-megaphone"/></svg></div><h3>Digital Outreach</h3><p>We reach employers and job seekers through social media, SEO and targeted campaigns.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-link"/></svg></div><h3>Industry Partnerships</h3><p>Partnerships with key organisations that help us source top talent across sectors.</p></div>
+      <div class="card rv"><div class="ico"><svg><use href="#i-bulb"/></svg></div><h3>Thought Leadership</h3><p>Webinars, whitepapers and industry forums that keep us at the front of hiring trends.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="bg2" id="team">
+  <div class="container">
+    <div class="center rv">
+      <span class="eyebrow">Leadership</span>
+      <h2>Meet our management team</h2>
+    </div>
+    <div class="team-grid">
+      <div class="member rv"><div class="avatar">PP</div><div><h3>Ms. Priya Paul</h3><div class="role">Business Expansion & Recruitment Strategy</div><p>An experienced recruitment and business-growth professional. Priya leads strategic hiring and streamlines recruitment for sustainable expansion.</p></div></div>
+      <div class="member rv"><div class="avatar">JS</div><div><h3>Ms. Jaya Singh</h3><div class="role">Head of Recruitment</div><p>Jaya has 15 years in talent acquisition and specialises in building and scaling high-performing recruitment teams. She keeps hiring efficient, inclusive and focused on results.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding-bottom:0">
+  <div class="container">
+    <div class="cta rv">
+      <div>
+        <h2>Your next great hire is just a conversation away.</h2>
+        <p>Tell us what you need. We'll tailor our service to your business.</p>
+      </div>
+      <div class="btns">
+        <a href="tel:+919326999866" class="btn btn-white"><svg width="18" height="18"><use href="#i-phone"/></svg>Call Now</a>
+        <a href="https://wa.me/919326999866?text=Hi%20Skill%20Bridge%2C%20I%27d%20like%20to%20discuss%20a%20hiring%20requirement." target="_blank" rel="noopener" class="btn btn-ghost"><svg width="18" height="18"><use href="#i-wa"/></svg>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="rv">
+      <span class="eyebrow">Contact Us</span>
+      <h2>Let's find your perfect hire.</h2>
+      <p class="lead">Share your requirement or your profile. Our team will get back to you quickly.</p>
+      <div class="cinfo">
+        <a href="tel:+919326999866"><div class="ico"><svg><use href="#i-phone"/></svg></div><div><small>Call / WhatsApp</small><b>+91 93269 99866</b></div></a>
+        <a href="tel:+918826169632"><div class="ico"><svg><use href="#i-phone"/></svg></div><div><small>Alternate number</small><b>+91 88261 69632</b></div></a>
+        <a href="https://www.skillbridgepro.in" target="_blank" rel="noopener"><div class="ico"><svg><use href="#i-globe"/></svg></div><div><small>Website</small><b>www.skillbridgepro.in</b></div></a>
+        <div><div class="ico"><svg><use href="#i-building"/></svg></div><div><small>Company</small><b>Skill Bridge · A unit of Narendra Infotech</b></div></div>
+      </div>
+    </div>
+    <form class="card rv" id="form" novalidate>
+      <div class="tabs" role="tablist">
+        <button type="button" class="on" data-mode="employer" role="tab" aria-selected="true">I'm Hiring</button>
+        <button type="button" data-mode="seeker" role="tab" aria-selected="false">I'm a Job Seeker</button>
+      </div>
+      <div class="row">
+        <div class="field"><label for="name">Full Name *</label><input id="name" required autocomplete="name" placeholder="Your name"></div>
+        <div class="field"><label for="phone">Phone *</label><input id="phone" type="tel" required autocomplete="tel" placeholder="+91"></div>
+      </div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@company.com"></div>
+      <div class="emp">
+        <div class="row">
+          <div class="field"><label for="company">Company</label><input id="company" autocomplete="organization" placeholder="Company name"></div>
+          <div class="field"><label for="roles">No. of Positions</label><select id="roles"><option>1</option><option>2–5</option><option>6–10</option><option>10+</option></select></div>
+        </div>
+      </div>
+      <div class="sk hide">
+        <div class="row">
+          <div class="field"><label for="exp">Experience</label><select id="exp"><option>Fresher</option><option>1–3 years</option><option>3–7 years</option><option>7–12 years</option><option>12+ years</option></select></div>
+          <div class="field"><label for="interest">Interested In</label><select id="interest"><option>Job opportunities (Free)</option><option>Resume writing</option><option>Interview coaching</option><option>Skill development</option></select></div>
+        </div>
+      </div>
+      <div class="field"><label for="msg" id="msgL">Hiring Requirement</label><textarea id="msg" placeholder="Role, location, CTC range, timeline..."></textarea></div>
+      <button class="btn btn-red" style="width:100%" type="submit"><svg width="20" height="20"><use href="#i-wa"/></svg>Send via WhatsApp</button>
+      <p class="form-note">Your details open in WhatsApp, ready to send to our team.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="fgrid">
+      <div>
+        <a href="#top" class="brand"><svg><use href="#logo-w"/></svg><div><b>SKILL BRIDGE</b><small>Connecting People</small></div></a>
+        <p>A technology-driven recruitment consultancy that connects exceptional talent with forward-looking companies.</p>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#team">Leadership</a></li><li><a href="#process">How it Works</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="#services">AI Candidate Matching</a></li><li><a href="#services">Employer Branding</a></li><li><a href="#seekers">Resume Writing</a></li><li><a href="#seekers">Interview Coaching</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li><a href="tel:+919326999866">+91 93269 99866</a></li><li><a href="tel:+918826169632">+91 88261 69632</a></li><li><a href="https://www.skillbridgepro.in" target="_blank" rel="noopener">www.skillbridgepro.in</a></li></ul></div>
+    </div>
+    <div class="fbot"><span>© <span id="yr">2026</span> Skill Bridge · A unit of Narendra Infotech. All rights reserved.</span><span>Connecting People</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/919326999866" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  var nav=document.getElementById('nav'),burger=document.getElementById('burger');
+  function onScroll(){nav.classList.toggle('scrolled',window.scrollY>10)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+  document.querySelectorAll('#links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)})});
+
+  // reveal
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add('in')});
+
+  // fee calculator
+  var ctc=document.getElementById('ctc'),r=document.getElementById('ctcR'),fee=document.getElementById('fee'),note=document.getElementById('feeNote');
+  function inr(n){return '₹'+Math.round(n).toLocaleString('en-IN')}
+  function calc(v){
+    v=parseFloat(v);if(!(v>0)){fee.textContent='₹0';note.textContent='Enter a CTC to estimate';return}
+    var rate=v<=15?8.33:12;
+    fee.textContent=inr(v*100000*rate/100);
+    note.textContent='at '+rate+'% · CTC '+(v<=15?'up to':'above')+' ₹15 LPA';
+  }
+  ctc.addEventListener('input',function(){r.value=ctc.value;calc(ctc.value)});
+  r.addEventListener('input',function(){ctc.value=r.value;calc(r.value)});
+  calc(ctc.value);
+
+  // form tabs
+  var mode='employer',tabs=document.querySelectorAll('.tabs button');
+  function setMode(m){
+    mode=m;
+    tabs.forEach(function(t){var on=t.dataset.mode===m;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});
+    document.querySelector('.emp').classList.toggle('hide',m!=='employer');
+    document.querySelector('.sk').classList.toggle('hide',m!=='seeker');
+    document.getElementById('msgL').textContent=m==='employer'?'Hiring Requirement':'About You';
+    document.getElementById('msg').placeholder=m==='employer'?'Role, location, CTC range, timeline...':'Current role, skills, preferred location, expected CTC...';
+    document.getElementById('email').placeholder=m==='employer'?'you@company.com':'you@email.com';
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){setMode(t.dataset.mode)})});
+  document.querySelectorAll('[data-tab]').forEach(function(a){a.addEventListener('click',function(){setMode(a.dataset.tab)})});
+
+  // submit → WhatsApp
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var g=function(id){return document.getElementById(id).value.trim()};
+    var name=document.getElementById('name'),phone=document.getElementById('phone');
+    var ok=true;[name,phone].forEach(function(f){var bad=!f.value.trim();f.style.borderColor=bad?'#C01F24':'';if(bad)ok=false});
+    if(!ok){(name.value.trim()?phone:name).focus();return}
+    var lines=mode==='employer'
+      ?['*New Hiring Enquiry – Skill Bridge*','Name: '+g('name'),'Phone: '+g('phone'),'Email: '+g('email'),'Company: '+g('company'),'Positions: '+g('roles'),'Requirement: '+g('msg')]
+      :['*Job Seeker Profile – Skill Bridge*','Name: '+g('name'),'Phone: '+g('phone'),'Email: '+g('email'),'Experience: '+g('exp'),'Interested in: '+g('interest'),'About: '+g('msg')];
+    window.open('https://wa.me/919326999866?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+  });
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
